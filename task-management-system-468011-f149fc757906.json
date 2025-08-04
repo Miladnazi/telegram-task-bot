@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "task-management-system-468011",
+  "private_key_id": "f149fc7579062fcd7e3c83517ba669b0f43a20d7",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC26krFu5nhqyP2\nW1nr0BYoWxR0E6kylobWe0CuEPg74CGCWnAV3J1jMA9j8rsp9So0rT4EWXem6pZ/\nYBz9tFCJV3E/o9JHaqLwzeURVPO7VvleReZLlp1v2FvOzJT4HDiAbyNkJFdPt2OJ\nj9Qs2ro2E0aUDEo7HVKn/bhs3GKHyKkcfFMlAI1F+2HSPHlGcS1jj0Z4eMmot9dX\n9WEwwhblCAk7hLfAr/X2FVae7vfcN39ZLGG1vY+OY0OlRAsFnrKXA/vORFdwZ+UY\nhLtO+10ytQV+eryxryJaQaVq0TeEoeGls84iwW9FH6RtCCSDPS7upSSKNeY2uYmT\ngj0z2FMnAgMBAAECggEAQs5PgOiDy2g2OkQjE31smlCpp7uGkHNpy+w4M1r/Tt8N\nXg6p4VIyKYfkFx0QPsLMJ3EetXf3u37yeJMiA4dX4tGNCzFKG8tWt5x7jVj5q/KY\nIVZmRjU8Sx06as1Nm1CzUjVFN84OFY9lS1i8paU9XYKsxGW4tt5+0dxY/2l+kxiY\nbgy63eM5hFZSVrqY+O//3v17cwXNOSk4EhiOruiBywTyoKAwYCaFMV2nioXwTe9N\n54aoAGSdFRnsB8C4vtCCmBoN0bdA1mMLS2QOzhlXFvoIVZnV+et846mx/bI7MnEm\ngqcu0DhfI8DrOJkwmSWuEJdGA7ru2aLjwpq5LNroAQKBgQDirSMTJcONWp+FcIm1\n9dlA438h0lrepURkelUZHfAA8xJWOW5MQKJ+W0684mDxJesqJWzmnK61auIGx75W\nLcmFAdNogmT/6bs4WR13xlLL2exTmJ03Kef5DJ+RGXgWkjzCr/I+fHZE0dTatXqG\neDIEa2pevT6wTC5jUIRihVrxLwKBgQDOk+nst7qyJg5FT8NddXXGsV/yKYakhZtO\no0Q1gyvq9KAptTklrasvejth3OyKm0PSOFHLyuQZLd5RCjhafr/xmP2EdDQFPbwO\n0WDSvZ6WTlVdiccm2/RvpNXegY9HkheBqEMV5ua5NVhRUNUMZHlKyazXTwJOVoDo\n8N5pqMyPiQKBgQC1LEb1feB/sWgAwoL+8YH0cCBjyvqgK52vZWtwyNHUIHOOgRac\nUajOr3IOXC25cGI2bHVPGPo2vDftzWZfAPepnFz5kgbh2FGwZuG7osL4dbSC2F8I\nATGMiD9dPOsTt0xjGzfWI6pvtPqY2CYXJihsCeKZ2E4roKgO7wLwr7+RNwKBgBbO\nJ331jovKPbsTIis4I2dq/3+Za/7PrSSSS55ou7l1hhT0p7lsIcDdCp80J3zpxSP5\nCbao0GOjN67UpQIAiioezKYJuhB2D0PHg5vgSRiozy3DXxQAJk0I8n9c6DdrfmLW\n84kAc6owpG5dsRdsJCPIfedLFqMVU6fjp3oco3CZAoGBAL947NvCVVrLylkOGJEV\nIlVdIymn9XEG0f0+vkKMSBXXHftejwE3f7TOH1gRfAk9EEOttrrbrqVscQmkJPJI\nhtzbYy6OnSjZU5SreWmDbvo3FLQ8xfaWRhtkUIGCxCnaHleDOQ3SOI2prMoW6zct\nXH98e6W6MRzkrxE630oVx+9V\n-----END PRIVATE KEY-----\n",
+  "client_email": "task-management-system@task-management-system-468011.iam.gserviceaccount.com",
+  "client_id": "114659939827194797817",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/task-management-system%40task-management-system-468011.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
